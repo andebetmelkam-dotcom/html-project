@@ -1,0 +1,13 @@
+a {
+  background-color: rgb(194, 194, 203);
+  color: black;
+  text-align: center;
+  display: -webkit-flex;
+  padding: 12px 20px;
+  text-decoration: burlywood;
+}
+
+a :hover {
+  background-color: rgb(129, 146, 17);
+  color: red;
+}

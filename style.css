@@ -1,0 +1,40 @@
+h1 {
+  color: white;
+  font-size: 30px;
+}
+h3 {
+  color: blue;
+  font-size: 50px;
+  border-style: solid;
+  border-radius: 100px;
+}
+body {
+  background-color: none;
+  background-image: url("./pics/hokum.jpg");
+  background-attachment: fixed;
+}
+
+#solid {
+  border-style: solid;
+  border-width: 55px;
+  border-color: black;
+}
+#dotted {
+  border: 5px dotted rgb(3, 139, 3);
+  /*
+  border-style: dotted;
+  border-width: 5px;
+  border-color: rgb(114, 11, 11);
+  */
+}
+#double {
+  border-style: double;
+  border-width: 5px;
+  border-color: black;
+}
+#dashed {
+  border-style: dashed;
+  border-width: 5px;
+  border-color: black;
+  border-bottom-style: solid;
+}
